@@ -6,4 +6,4 @@
 商业版：包含所有功能，无使用限制。 ##网站：[](https://www.scirra.com/)  (这是关于construct2的官方网站，上面有很多大神的指导，看后让人受益匪浅，推荐小白使用) 
 ##HTML5简单介绍：HTML5是一种web标记语言，用于开发网页使用。HTML是web应用中一种”超文本标记语言（HTML）“的第五次重大修改，我们将这次修改后的HTML标准，称之为"HTML5"。html5就是包括HTML、CSS和JavaScript在内的一套技术组合，强化了Web网页的表现性能。其次，追加了本地数据库等 Web 应用的功能。所以说未来HTML5 将成为 HTML、XHTML 以及 HTML DOM 的新标准。但是HTML5 仍处于完善之中。然而，大部分现代浏览器已经具备了某些 HTML5 支持。 #construct2入门（说了这么多废话，终于要进入正题了） 
 ##插入物体与添加图层   
->通过双击空白界面，点击插入背景图层，导入图片，通过自由缩放使图片覆盖图层。 ![图示](https://www.scirra.com/images/articles/insertobject.png)
+>通过双击空白界面，点击插入背景图层，导入图片，通过自由缩放使图片覆盖图层。
